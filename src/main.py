@@ -45,6 +45,7 @@ chassis = DriveTrain(leftSide, rightSide)
 # Functions
 # ----------
 
+
 def tankChassis():
     leftStickPos = controller.axis3.position()
     rightStickPos = controller.axis2.position()
@@ -109,7 +110,6 @@ def usercontrol():
 # -----
 
 
-
 pre_auton()
 
 # create competition instance
@@ -120,5 +120,3 @@ brain.screen.clear_screen()
 
 while True:
     wait(100, MSEC)
-
-
